@@ -1,0 +1,32 @@
+
+The overall system specifications were established before the hardware design commenced.
+The operating frequency bands were selected because they are widely used for
+Wi-Fi, Bluetooth, industrial wireless communication, and other ISM-band applications,
+making them suitable for laboratory research and RF system analysis.
+72
+System Requirements
+Frequency Planning
+Noise Source Design
+Signal Conditioning
+AM Modulation
+Frequency Upconversion
+RF Amplification
+Impedance Matching
+Directional Antenna
+System Testing
+Figure 3.2: System Design Flowchart
+Table 3.2: System Design Parameters
+Parameter Design Value
+Operating Band 2.4 GHz ISM
+Second Operating Band 5.8 GHz ISM
+Supply Voltage 12 V DC
+Noise Source 6.8 V Zener Diode
+Carrier Frequency 1 kHz
+Mixer ADE-30 Double Balanced
+Mixer
+Local Oscillator MS-3000 VCO
+RF Amplifier RF2126
+Antenna Gain 11 ±1 dBi
+Impedance 50 Ω
+Polarization Linear Vertical
+VSWR 1.92 : 1
