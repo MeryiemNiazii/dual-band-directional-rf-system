@@ -1,0 +1,24 @@
+This project presents the design and development of a dual band directional jamming
+system intended for counter-Unmanned Aerial Vehicle (UAV) applications operating
+in the Industrial, Scientific and Medical (ISM) frequency bands of 2.4 GHz and 5.8
+GHz. The increasing availability and misuse of commercial drones for unauthorized
+surveillance, smuggling, and security breaches have created a growing demand for
+effective electronic countermeasure systems capable of disrupting drone communication
+links.
+The proposed system employs a noise-based jamming approach in which a Zener
+diode operating in avalanche breakdown mode is utilized as the primary noise source
+for generating random noise signals. The generated noise is processed through a
+modulation stage and subsequently upconverted to the target frequency bands using
+RF mixer circuits. The resulting RF signals are amplified using RF power amplification
+stages and transmitted through directional antennas to maximize the radiated power
+density toward the target while minimizing interference to surrounding communication
+systems.
+The developed architecture focuses on disrupting command, control, telemetry, and
+video transmission links commonly used by commercial UAVs in the 2.4 GHz and 5.8
+GHz ISM bands. Experimental evaluation was performed to analyze the performance
+of individual subsystems including noise generation, modulation, frequency conversion,
+RF amplification, and antenna integration.
+The proposed dual band directional jammer provides a cost-effective and scalable
+electronic countermeasure solution for protecting sensitive areas against unauthorized
+UAV activities and establishes a foundation for future research in adaptive and
+intelligent counter-drone technologies.
